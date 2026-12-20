@@ -10,9 +10,6 @@
     <a href="https://github.com/iamvikshan/bento/actions/workflows/releases.yml">
         <img src="https://github.com/iamvikshan/bento/actions/workflows/releases.yml/badge.svg" alt="Releases" height="22"/>
     </a>
-    <a href="https://github.com/iamvikshan/bento/actions/workflows/cla.yml">
-        <img src="https://github.com/iamvikshan/bento/actions/workflows/cla.yml/badge.svg" alt="CLA" height="22"/>
-    </a>
     <a href="https://wakatime.com/badge/user/8535571c-1079-48d4-ac47-11a817f61249/project/e65427d1-3d46-4255-857a-8676a9e9d8aa">
         <img src="https://wakatime.com/badge/user/8535571c-1079-48d4-ac47-11a817f61249/project/e65427d1-3d46-4255-857a-8676a9e9d8aa.svg" alt="WakaTime" height="22"/>
     </a>

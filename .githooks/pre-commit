@@ -1,0 +1,25 @@
+#!/usr/bin/env sh
+set -e
+if [ "${GITHOOKS_SKIP:-}" = "1" ]; then
+  echo "GITHOOKS_SKIP=1; skipping pre-commit hooks"
+  exit 0
+fi
+sh "$(git rev-parse --show-toplevel)/.githooks/sentry.sh" || exit $?
+
+echo "Running Bun formatter and Oxlint on staged files..."
+bun fmt --staged
+
+LINT_LIST="$(mktemp)"
+trap 'rm -f "$LINT_LIST"' EXIT
+
+git diff --cached --name-only --diff-filter=ACMR | while IFS= read -r file; do
+  case "$file" in
+    *.ts|*.tsx|*.js|*.jsx|*.mjs)
+      printf '%s\n' "$file" >> "$LINT_LIST"
+      ;;
+  esac
+done
+
+if [ -s "$LINT_LIST" ]; then
+  tr '\n' '\0' < "$LINT_LIST" | xargs -0 ./node_modules/.bin/oxlint || exit 1
+fi
