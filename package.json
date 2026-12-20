@@ -9,15 +9,15 @@
   "scripts": {
     "start": "bun run src/index.ts",
     "dev": "bun --watch run src/index.ts",
-    "f": "oxfmt --write .",
-    "f:check": "oxfmt --check .",
+    "f": "bun fmt",
+    "f:check": "bun fmt --check",
     "lint:fix": "oxlint --fix .",
     "lint": "oxlint .",
     "type": "tsgo --noEmit",
     "check": "bun run type && bun run lint",
     "bs": "mkdir -p scripts && curl -sfL https://raw.githubusercontent.com/iamvikshan/.github/main/scripts/bootstrap.sh > scripts/bootstrap.sh && chmod +x scripts/bootstrap.sh && scripts/bootstrap.sh",
     "upd": "sudo apt update && sudo apt upgrade -y && bun upgrade && bun update --latest && bun i && bun f",
-    "prepare": "test -d .git && husky || true"
+    "prepare": "test -d .git && git config core.hooksPath .githooks || true"
   },
   "dependencies": {
     "@elysiajs/cors": "^1.4.2",
@@ -33,9 +33,6 @@
     "@typescript/native-preview": "^7.0.0-dev.20260622.1",
     "conventional-changelog-conventionalcommits": "^10.0.0",
     "conventional-changelog-gitmoji": "^0.2.5",
-    "husky": "^9.1.7",
-    "lint-staged": "^17.0.8",
-    "oxfmt": "^0.83.0",
     "oxlint": "^1.71.0",
     "oxlint-tsgolint": "^7.0.2009",
     "semantic-release": "^25.0.5",

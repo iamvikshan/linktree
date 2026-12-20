@@ -1,0 +1,27 @@
+[fmt]
+printWidth = 80
+tabWidth = 2
+useTabs = false
+semi = false
+singleQuote = true
+jsxSingleQuote = true
+quoteProps = "as-needed"
+trailingComma = "none"
+bracketSpacing = true
+arrowParens = "avoid"
+proseWrap = "always"
+endOfLine = "lf"
+sortPackageJson = false
+ignorePatterns = [
+  "node_modules/",
+  "*ignore*",
+  "*.sh",
+  "*.bat",
+  "*.nix",
+  "*.replit",
+  "*.example",
+  "*.jpeg",
+  "*.env",
+  "*.lock*",
+  "CHANGELOG.md"
+]
