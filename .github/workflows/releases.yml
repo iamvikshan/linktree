@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
 
       - name: Setup Node, Bun and install dependencies
-        uses: iamvikshan/.github/.github/actions/bun-node@main
+        uses: iamvikshan/.github/.github/actions/bun-node@c2df815bca1e290ef03467c6cd82c3461d21b119 # main
 
       - name: Semantic Release
         id: semantic_release
