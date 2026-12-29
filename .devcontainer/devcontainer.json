@@ -1,6 +1,6 @@
 {
   "name": "Ubuntu + Bun",
-  "image": "vikshan/ubuntu-bun:latest",
+  "image": "vikshan/ubuntu-bun:latest@sha256:0d7438730c8d84032c9dafd74cc4aa6fe0911bc3946212230943a72f4ef32165",
   "features": {
     "ghcr.io/devcontainers/features/github-cli:1": {
       "installDirectlyFromGitHubRelease": true,
